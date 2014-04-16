@@ -20,8 +20,8 @@ outerRadius: float. Set the outer radius of the AFG object to be this value in m
 outerRadiusAtmo: float. Use the atmosphere's end as the outer radius (outerRadiusAtmo = true)
 
 outerRadiusMult: float. Multiply celestial body's radius by this. (outerRadiusMult = 1.05)
----
 
+---
 One of: innerRadius, innerRadiusMult (as above, but no innerRadiusAtmo available for obvious reasons)
 
 ---
