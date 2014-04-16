@@ -8,7 +8,7 @@ i.e.
 		//stuff goes here
 	}
 }`
-###
+***
 Supported settings:
 
 One of: outerRadius, outerRadiusAtmo, or outerRadiusMult
