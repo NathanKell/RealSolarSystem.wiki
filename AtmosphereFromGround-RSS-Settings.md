@@ -1,4 +1,4 @@
-#Setup
+###Setup
 Place an AtmosphereFromGround subnode in your celestial body node in RealSolarSystem.cfg
 i.e.
 `Kerbin
@@ -12,7 +12,7 @@ i.e.
 
 ***
 
-#Supported settings:
+###Supported settings:
 
 One of: outerRadius, outerRadiusAtmo, or outerRadiusMult
 
