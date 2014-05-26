@@ -1,0 +1,1 @@
+The scale factor for meshes in scaled space is 1:6000 (Jool's scaled-space mesh is has a radius of 1,000; Jool has a radius of 6,000,000).
