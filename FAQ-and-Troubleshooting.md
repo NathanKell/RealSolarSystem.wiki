@@ -5,4 +5,4 @@ A: 1. Make sure your terrain detail setting in KSP's Settings menu (Graphics Set
 
 Q: KSP hangs on the "Loading" screen
 
-A: Make sure RealSolarSystem.cfg has the line "wrap = false" at the top of the file, right below the first {
+A: This is *normal* the first time you launch KSP. Just wait it out, it may take 15-20 minutes. After that, it will be fast to load.
