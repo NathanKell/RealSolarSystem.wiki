@@ -15,6 +15,7 @@ reorientInitialUp = Vector3, the up-vector to use when reorienting the model. Sh
 reorientFinalAngle = float (degrees), angular offset for orienting KSC. If the runway doesn't point due east, use this.
 
 **PQSMod_MapDecalTangent**
+
 radius = double, radius in meters to use the decal heightmap instead of the base terrain heightmap (the default heighmap for this particular instance is flat, since it's used to flatten the land around KSC)
 
 heightMapDeformity = double, height in meters for pure white in the heightmap. Basically controls the height of the flat land.
