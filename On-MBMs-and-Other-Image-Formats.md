@@ -1,0 +1,13 @@
+Size on disk is not directly related to size in memory.
+On load, KSP will load *all* textures, uncompress them, and then recompress them to DXT1 or 5 (5 if the texture has an alpha channel). There is one exception: mbms which have a "do not compress ingame" flag will be left uncompressed.
+
+There are some loader bugs, which it's unclear if they are still in KSP, namely that some PNGs do not get mipmaps generated for them on load, and that TGAs are left as RGB or RGBA (i.e. uncompressed) rather than compressed to DXT (note that of course this still has nothing to do with whether your TGA was compressed on disk; as I said, *all* files are uncompressed on load first, before *anything* else happens.)
+
+If you see differences in memory ingame from converting files, that's due to the various loaders using more memory and garbage collection not freeing it yet. It will all even out in the end, unless the loaders have memory leaks.
+
+Finally, as of version 0.20 of KSP, since all textures are the same formats ingame, the extension of a texture doesn't matter at all. In fact, models and textures are read in *before* anything else, and *all* models and textures in GameData are loaded, regardless of whether they will be used for anything. Since models are only "tied" to textures after both have been loaded, KSP will look for a texture in the same folder as the mu with the same name-before-extension as is requested by the mu. This is because it's requested from the GameDatabase. If you have multiple files of the same name (but different extension) only one will ever be referenced by models (but both will be loaded and take up space. So don't do this); and if you have a model000.png and the model requests model000.mbm that doesn't matter, because the extension isn't used; what it's actually requesting is "a texture in GameDatabase with the URI /path/to/model/requestedTextureName
+
+That's also so that in a cfg in a MODEL node you can replace textures (i.e. you could do texture = model000, path/to/some/other/texture)
+
+The long and short is, converting textures to save memory is a fool's errand. Convert away from mbm only if you have limited *disk* space, or if you want to edit the image; if you do convert away from mbm, delete the mbm so that there is only one file.
+As you say, because disk read is slower than decompression, it may make sense to speed things up by converting to PNG so KSP has to read less data from the disk (even though it then takes some CPU time to decompress, whereas it takes 0 CPU time to decompress a mbm since mbms aren't compressed). 
