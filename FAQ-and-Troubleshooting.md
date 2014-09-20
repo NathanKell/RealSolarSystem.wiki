@@ -6,3 +6,7 @@ A: 1. Make sure your terrain detail setting in KSP's Settings menu (Graphics Set
 Q: KSP hangs on the "Loading" screen
 
 A: This is *normal* the first time you launch KSP. Just wait it out, it may take 15-20 minutes. After that, it will be fast to load.
+
+Q: the orbits of the moon and all planets are tilted. 
+
+A: This is the only way the 23.44 degree deviation of the Earth's axis can be implemented. It's not a bug. 
