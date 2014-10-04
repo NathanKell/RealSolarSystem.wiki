@@ -14,7 +14,9 @@ So, to put a satellite in orbit around Earth exactly into the plane of the eclip
 				INC = 23.4460377798407
 				LPE = 217.42608688242
 				LAN = 359.996501461213
-				MNA = 1.40520636621342
-				EPH = 79634905.4861304
+				MNA = 
+				EPH = 
 				REF = 1
 			}
+
+(MNA and EPH should not be changed.) 
