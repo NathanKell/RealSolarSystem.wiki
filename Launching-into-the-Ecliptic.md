@@ -4,3 +4,17 @@ To put the satellite in perfect alignment with the ecliptic, I use the orbital e
 
 			inclination         = 23.44603795469773
 			LAN                 = 359.9965004168758
+
+So, to put a satellite in orbit around Earth exactly into the plane of the eclipitc change the orbit structure to the following in your persistent.sfs save file:
+
+	ORBIT
+			{
+				SMA = 6571000.23884298
+				ECC = 0
+				INC = 23.4460377798407
+				LPE = 217.42608688242
+				LAN = 359.996501461213
+				MNA = 1.40520636621342
+				EPH = 79634905.4861304
+				REF = 1
+			}
