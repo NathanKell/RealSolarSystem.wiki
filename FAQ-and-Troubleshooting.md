@@ -10,3 +10,7 @@ A: This is *normal* the first time you launch KSP. Just wait it out, it may take
 Q: the orbits of the moon and all planets are tilted. 
 
 A: This is the only way the 23.44 degree deviation of the Earth's axis can be implemented. It's not a bug. 
+
+Q: How do I find out the time of a particular real-life date?
+
+A: Day 1 Year 1 is Jan 1 1951 at midnight GMT. Since KSP thinks *every* year is 365 days (oh, and make sure your settings are on "Earth time" not "Kerbin time" in KSP's settings menu), you will have to figure out what day of the year Oct 15 is, then offset by the number of leap years since 1951. 
