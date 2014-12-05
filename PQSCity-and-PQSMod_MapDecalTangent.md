@@ -1,3 +1,10 @@
+**Variable Types**
+bool = True / False (a Boolean value)
+double = X.YY (a double-precision floating-point number, i.e. a "real number")
+float = same as above, just lower-precision
+int = X (an integer)
+Vector3 = X.XX, Y.YY, Z.ZZ ( a 3-dimensional vector, i.e. a triplet of floats)
+
 **PQSCity**
 
 lodvisibleRangeMult = double, multiplier to the maximum range at which KSC is displayed
@@ -22,4 +29,4 @@ heightMapDeformity = double, height in meters for pure white in the heightmap. B
 
 absolute = bool, whether the heightmap is applied absolutely (so deformity = height in meters above sea level + offset [see below]) or relatively (so deformity = height above existing terrain feature)
 
-absoluteOffset = "base" height for the decal. If this is 100 and deformity = 50, then pure black in the heightmap = 100m and pure white = 150m.
+absoluteOffset = double, "base" height for the decal. If this is 100 and deformity = 50, then pure black in the heightmap = 100m and pure white = 150m.
