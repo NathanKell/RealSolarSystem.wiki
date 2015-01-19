@@ -1,4 +1,4 @@
-You cannot launch into an orbit of inclination less than the latitude of your launch site. You can, however, use other means to gain a lower-inclination final orbit.
+You cannot launch directly into an orbit of inclination less than the latitude of your launch site. You can, however, use other means to gain a lower-inclination final orbit.
 
 1. Make a dogleg during ascent. See [here (large book on rockets and ascents, section on doglegs](http://books.google.com/books?id=xBYYasVPpvAC&pg=PA158&dq=rockets+and+spacecraft+propulsion+dog-leg&hl=en&sa=X&ei=p95vU8TjK6TesASJyoGYDg&ved=0CDMQ6AEwAA#v=onepage&q&f=false) or [here for a general overview of rendezvous ascents](http://www.baen.com/rendezvous.asp). Basically you yaw some during ascent, making a "dogleg" or kink in your ascent trajectory. You can use this to change your ascent azimuth, and thus inclination; it is, however, more useful for increasing than decreasing inclination, since the impetus for your inclination comes from gravity's pull due to your offset from the equator, and thus builds throughout your ascent until you reach the equator.
 
