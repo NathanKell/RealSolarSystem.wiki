@@ -2,6 +2,8 @@ Where's space begin? Where's high space? Who knows?
 
 This table does, that's who.
 
+Last updated Real Solar System *v8.5*.
+
 |=====
 | *Body*  |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*
 | Mercury | (27km)     | Nil        | 2,000km     
