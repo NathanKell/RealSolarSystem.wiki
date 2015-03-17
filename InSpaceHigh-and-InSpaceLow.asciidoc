@@ -1,0 +1,25 @@
+Where's space begin? Where's high space? Who knows?
+
+This table does, that's who.
+
+|=====
+| *Body*  |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*
+| Mercury | (27km)     | Nil        | 2,000km     
+| Venus   |  22km      | 140km      | 2,000km     
+| Earth   |  50km      | 130km      | 35,786km    
+| Moon    |  (7km)     | Nil        | 200km       
+| Mars    | (12km)     | 130km      | 2,000km
+| Phobos  |  (1km)     | Nil        | 5km
+| Deimos  |  (1km)     | Nil        | 5km
+| Jupiter | 186km      | 800km      | 4,000km
+| Io      | (18km)     | Nil        | 500km
+| Europa  | (10km)     | Nil        | 500km
+| Ganymede| (18km)     | Nil        | 500km
+| Callisto| (18km)     | Nil        | 500km
+| Saturn  | 410km      | 830km      | 3,000km
+| Titan   |  80km      | 600km      | 500km
+| Uranus  | 191km      | 390km      | 3,000km
+| Pluto   | (18km)     | Nil        | 100km
+|====
+
+what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table above.
