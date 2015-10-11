@@ -15,7 +15,7 @@ GameData/RealSolarSystem/RSSKopernicus.cfg.
 | Mercury | (27km)     | Nil        | 2,000km     
 | Venus   |  22km      | 140km      | 200km (It used to be 2,000km. Maybe a typo?)     
 | Earth   |  50km      | 130km      | 35,786km    
-| Moon    |  (7km)     | Nil        | 200km       
+| Moon    |  (7km)     | Nil        | 200km  (100km with RP-0)     
 | Mars    | (12km)     | 130km      | 2,000km
 | Phobos  |  (1km)     | Nil        | 5km
 | Deimos  |  (1km)     | Nil        | 5km
