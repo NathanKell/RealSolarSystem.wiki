@@ -9,6 +9,9 @@ what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but 
 This information can be found on: 
 GameData/RealSolarSystem/RSSKopernicus.cfg.
 
+More information about science values can be found on [RP0 wiki] (https://github.com/KSP-RO/RP-0/wiki/Science) 
+
+
 
 |=====
 | *Body*  |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*
