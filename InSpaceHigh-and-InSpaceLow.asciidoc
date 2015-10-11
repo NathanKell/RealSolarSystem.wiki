@@ -4,6 +4,12 @@ This table does, that's who.
 
 Last updated Real Solar System *v8.5*.
 
+what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table above.
+
+This information can be found on: 
+GameData/RealSolarSystem/RSSKopernicus.cfg.
+
+
 |=====
 | *Body*  |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*
 | Mercury | (27km)     | Nil        | 2,000km     
@@ -24,7 +30,4 @@ Last updated Real Solar System *v8.5*.
 | Pluto   | (18km)     | Nil        | 100km
 |====
 
-what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table above.
 
-This information can be found on: 
-GameData/RealSolarSystem/RSSKopernicus.cfg.
