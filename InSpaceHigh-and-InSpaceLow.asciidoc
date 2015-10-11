@@ -25,3 +25,6 @@ Last updated Real Solar System *v8.5*.
 |====
 
 what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table above.
+
+This information can be found on: 
+GameData/RealSolarSystem/RSSKopernicus.cfg.
