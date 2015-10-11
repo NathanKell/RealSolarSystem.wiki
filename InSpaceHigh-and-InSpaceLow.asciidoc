@@ -13,7 +13,7 @@ GameData/RealSolarSystem/RSSKopernicus.cfg.
 |=====
 | *Body*  |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*
 | Mercury | (27km)     | Nil        | 2,000km     
-| Venus   |  22km      | 140km      | 2,000km     
+| Venus   |  22km      | 140km      | 200km (It used to be 2,000km. Maybe a typo?)     
 | Earth   |  50km      | 130km      | 35,786km    
 | Moon    |  (7km)     | Nil        | 200km       
 | Mars    | (12km)     | 130km      | 2,000km
