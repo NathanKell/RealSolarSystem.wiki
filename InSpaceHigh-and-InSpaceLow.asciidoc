@@ -2,7 +2,7 @@ Where's space begin? Where's high space? Who knows?
 
 This table does, that's who.
 
-Last updated Real Solar System *v8.5*.
+Last updated Real Solar System *v10.2*.
 
 what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table above.
 
@@ -19,7 +19,7 @@ More information about science values can be found on [RP0 wiki] (https://github
 | Venus   |  22km      | 140km      | 200km (It used to be 2,000km. Maybe a typo?)     
 | Earth   |  50km      | 130km      | 35,786km    
 | Moon    |  (7km)     | Nil        | 200km  (100km with RP-0)     
-| Mars    | (12km)     | 130km      | 2,000km
+| Mars    |  12km      | 130km      | 2,000km
 | Phobos  |  (1km)     | Nil        | 5km
 | Deimos  |  (1km)     | Nil        | 5km
 | Jupiter | 186km      | 800km      | 4,000km
@@ -28,9 +28,19 @@ More information about science values can be found on [RP0 wiki] (https://github
 | Ganymede| (18km)     | Nil        | 500km
 | Callisto| (18km)     | Nil        | 500km
 | Saturn  | 410km      | 830km      | 3,000km
+| Mimas   | (1km)      | Nil        | 7km
+| Enceladus  | (2km)     | Nil      | 14km
+| Thetys  | (5km)     | Nil       | 50km
+| Dione  | (5km)     | Nil       | 50km
+| Rhea  | (5km)     | Nil       | 50km
 | Titan   |  80km      | 600km      | 500km
-| Uranus  | 191km      | 390km      | 3,000km
+| Iapetus  | (2.5km)     | Nil       | 10km
+| Uranus  | 191km      | 700km      | 3,000km
+| Neptune  | 191km      | 700km      | 3,000km
+| Triton  | (7km)     | Nil       | 80km
 | Pluto   | (18km)     | Nil        | 100km
+| Charon* | (1km) | Nil | 5km 
 |====
 
+* Charon is usually not displayed, but can be included by removing a z from the line with zbody=Charon 
 
