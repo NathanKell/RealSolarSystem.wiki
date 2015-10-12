@@ -11,6 +11,7 @@ GameData/RealSolarSystem/RSSKopernicus.cfg.
 
 More information about science values can be found on [RP0 wiki] (https://github.com/KSP-RO/RP-0/wiki/Science) 
 
+Charon is usually not displayed, but can be included by removing a z from the line with zbody=Charon 
 
 
 |=====
@@ -42,5 +43,4 @@ More information about science values can be found on [RP0 wiki] (https://github
 | Charon* | (1km) | Nil | 5km 
 |====
 
-* Charon is usually not displayed, but can be included by removing a z from the line with zbody=Charon 
 
