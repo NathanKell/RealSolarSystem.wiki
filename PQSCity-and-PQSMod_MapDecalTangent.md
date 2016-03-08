@@ -25,8 +25,8 @@ reorientFinalAngle = float (degrees), angular offset for orienting KSC. If the r
 
 radius = double, radius in meters to use the decal heightmap instead of the base terrain heightmap (the default heighmap for this particular instance is flat, since it's used to flatten the land around KSC)
 
-heightMapDeformity = double, height in meters for pure white in the heightmap. Basically controls the height of the flat land.
+heightMapDeformity = double, height in meters for pure white in the heightmap. Basically controls the height of the flat land above any absoluteOffset.
 
 absolute = bool, whether the heightmap is applied absolutely (so deformity = height in meters above sea level + offset [see below]) or relatively (so deformity = height above existing terrain feature)
 
-absoluteOffset = double, "base" height for the decal. If this is 100 and deformity = 50, then pure black in the heightmap = 100m and pure white = 150m.
+absoluteOffset = double, "base" height for the decal. If this is 100 and deformity = 50, then pure black in the heightmap = 100m and pure white = 150m above sea level.
