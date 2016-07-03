@@ -23,7 +23,7 @@ Charon is usually not displayed, but can be included by removing a z from the li
 | *Mars*     |  12km      | 130km      | 2,000km          | 5,000km
 | Phobos     |  (1km)     | Nil        | 5km              | 5km
 | Deimos     |  (1km)     | Nil        | 5km              | 5km
-| *Jupiter*  | 186km      | 800km      | 4,000km          | 100,000km
+| *Jupiter*  | 186km      | 800km      | 40,000km         | 100,000km
 | Io         | (18km)     | Nil        | 500km            | 2,000km
 | Europa     | (10km)     | Nil        | 500km            | 2,000km
 | Ganymede   | (18km)     | Nil        | 500km            | 2,000km
