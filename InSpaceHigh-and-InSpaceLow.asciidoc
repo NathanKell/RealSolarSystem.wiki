@@ -15,7 +15,7 @@ Charon is usually not displayed, but can be included by removing a z from the li
 
 
 |=====
-| *Body*     |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*(RSS)|*InSpaceHigh(RP0)
+| *Body*     |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*(RSS)|*InSpaceHigh*(RP0)
 | *Mercury*  | (27km)     | Nil        | 2,000km          | 5,000km
 | *Venus*    |  22km      | 140km      | 2,000km          | 5,000km
 | *Earth*    |  50km      | 140km      | 35,786km         | 35,786km   
