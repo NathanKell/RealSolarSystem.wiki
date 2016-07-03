@@ -28,7 +28,7 @@ Charon is usually not displayed, but can be included by removing a z from the li
 | Europa     | (10km)     | Nil        | 500km            | 2,000km
 | Ganymede   | (18km)     | Nil        | 500km            | 2,000km
 | Callisto   | (18km)     | Nil        | 500km            | 2,000km
-| *Saturn*   | 410km      | 830km      | 3,000km          | 100,000km
+| *Saturn*   | 410km      | 830km      | 30,000km          | 100,000km
 | Mimas      | (1km)      | Nil        | 7km              | 2,000km
 | Enceladus  | (2km)      | Nil        | 14km             | 2,000km
 | Thetys     | (5km)      | Nil        | 50km             | 2,000km
@@ -36,7 +36,7 @@ Charon is usually not displayed, but can be included by removing a z from the li
 | Rhea       | (5km)      | Nil        | 50km             | 2,000km
 | Titan      |  80km      | 600km      | 500km            | 2,000km
 | Iapetus    | (2.5km)    | Nil        | 10km             | 2,000km
-| *Uranus*   | 191km      | 700km      | 3,000km          | 100,000km
+| *Uranus*   | 191km      | 700km      | 30,000km          | 100,000km
 | *Neptune*  | 191km      | 700km      | 3,000km          | 100,000km
 | Triton     | (7km)      | Nil        | 80km             | 2,000km
 | *Pluto*    | (18km)     | Nil        | 100km            | 2,000km
