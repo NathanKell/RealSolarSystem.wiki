@@ -4,7 +4,7 @@ This table does, that's who.
 
 Last updated Real Solar System *v10.2*.
 
-what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table above.
+what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but there's data for it in the files, so it's in the table below.
 
 This information can be found on: 
 GameData/RealSolarSystem/RSSKopernicus.cfg.
