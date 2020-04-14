@@ -37,5 +37,7 @@ At this point you should select Jupiter as a target and fiddle with your maneuve
 
 As you can see in the screenshot above I'm not getting a Jupiter encounter no matter what I try. This usually means wrong launch time, looking at the screenshot above I would try launching later, you may encounter the same problem since we're essentially eyeballing our launch windows. Depending on your orbit you may need launching later or earlier, on the screenshot above you can see me coming way later which means I should **wait** for the winodw a little bit more on a launchpad. If you're noticing that you're passing your Apoapsis sooner than Jupiter arrives there - you should've launched **earlier**.
 
-Here's the screenshot on which I've got it right with UI turned off allowing you to see the orbits better. I'm sure you can easily figure out how to use Jupiter's gravity to travel to other planets afte that since it's gravity is extremely powerful. Here this tutorial ends. 
-![](https://i.imgur.com/cEryBWJ.png)
+Here's the screenshot on which I've got it right. Note the Earth-Sun-Jupiter angle being pretty close to 0 - it's unclear to me why the angle difference on some windows might be so great. The point is - look at the orbit you end up with and adjust depending on the situation i. e. launch earlier/later.
+
+I'm sure you can easily figure out how to use Jupiter's gravity to travel to other planets afte that since it's gravity is extremely powerful. Here this tutorial ends. 
+![](https://i.imgur.com/4NFjHey.png)
