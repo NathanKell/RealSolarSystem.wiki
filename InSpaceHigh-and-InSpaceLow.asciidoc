@@ -15,32 +15,32 @@ Charon is usually not displayed, but can be included by removing a z from the li
 
 
 |=====
-| *Body*     |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*(RSS)|*InSpaceHigh*(RP0)
-| *Mercury*  | (27km)     | Nil        | 2,000km          | 5,000km
-| *Venus*    |  22km      | 150km      | 2,000km          | 5,000km
-| *Earth*    |  50km      | 140km      | 35,786km         | 35,786km   
-| Moon       |  (7km)     | Nil        | 200km            | 150km
-| *Mars*     |  12km      | 125km      | 2,000km          | 5,000km
-| Phobos     |  (1km)     | Nil        | 5km              | 5km
-| Deimos     |  (1km)     | Nil        | 5km              | 5km
-| *Jupiter*  | 186km      | 1,400km    | 40,000km         | 100,000km
-| Io         | (18km)     | Nil        | 500km            | 2,000km
-| Europa     | (10km)     | Nil        | 500km            | 2,000km
-| Ganymede   | (18km)     | Nil        | 500km            | 2,000km
-| Callisto   | (18km)     | Nil        | 500km            | 2,000km
-| *Saturn*   | 410km      | 2,000km    | 30,000km          | 100,000km
-| Mimas      | (1km)      | Nil        | 7km              | 2,000km
-| Enceladus  | (2km)      | Nil        | 14km             | 2,000km
-| Thetys     | (5km)      | Nil        | 50km             | 2,000km
-| Dione      | (5km)      | Nil        | 50km             | 2,000km
-| Rhea       | (5km)      | Nil        | 50km             | 2,000km
-| Titan      |  80km      | 650km      | 500km            | 2,000km
-| Iapetus    | (2.5km)    | Nil        | 10km             | 2,000km
-| *Uranus*   | 191km      | 1,800km    | 30,000km          | 100,000km
-| *Neptune*  | 191km      | 1,400km    | 3,000km          | 100,000km
-| Triton     | (7km)      | 120km      | 80km             | 2,000km
-| *Pluto*    | (18km)     | 130km      | 100km            | 2,000km
-| Charon*    | (1km)      | Nil        | 5km              | 2,000km
+| *Body*     |*FlyingHigh*|*Atmosphere*|*InSpaceHigh*(RSS)|*InSpaceHigh*(RP0)|*InSpaceHigh*(RP1)
+| *Mercury*  | (27km)     | Nil        | 2,000km          | 5,000km          | 5,000km
+| *Venus*    |  22km      | 150km      | 2,000km          | 5,000km          | 6,000km
+| *Earth*    |  50km      | 140km      | 35,786km         | 35,786km         | 35,786km
+| Moon       |  (7km)     | Nil        | 200km            | 150km            | 150km
+| *Mars*     |  12km      | 125km      | 2,000km          | 5,000km          | 5,000km
+| Phobos     |  (1km)     | Nil        | 5km              | 5km              | 5km
+| Deimos     |  (1km)     | Nil        | 5km              | 5km              | 5km
+| *Jupiter*  | 186km      | 1,400km    | 40,000km         | 100,000km        | 100,000km
+| Io         | (18km)     | Nil        | 500km            | 2,000km          | 2,000km
+| Europa     | (10km)     | Nil        | 500km            | 2,000km          | 2,000km
+| Ganymede   | (18km)     | Nil        | 500km            | 2,000km          | 2,000km
+| Callisto   | (18km)     | Nil        | 500km            | 2,000km          | 2,000km
+| *Saturn*   | 410km      | 2,000km    | 30,000km         | 100,000km        | 100,000km
+| Mimas      | (1km)      | Nil        | 7km              | 2,000km          | 2,000km
+| Enceladus  | (2km)      | Nil        | 14km             | 2,000km          | 2,000km
+| Thetys     | (5km)      | Nil        | 50km             | 2,000km          | 2,000km
+| Dione      | (5km)      | Nil        | 50km             | 2,000km          | 2,000km
+| Rhea       | (5km)      | Nil        | 50km             | 2,000km          | 2,000km
+| Titan      |  80km      | 650km      | 500km            | 2,000km          | 2,000km
+| Iapetus    | (2.5km)    | Nil        | 10km             | 2,000km          | 2,000km
+| *Uranus*   | 191km      | 1,800km    | 30,000km         | 100,000km        | 100,000km
+| *Neptune*  | 191km      | 1,400km    | 3,000km          | 100,000km        | 100,000km
+| Triton     | (7km)      | 120km      | 80km             | 2,000km          | 2,000km
+| *Pluto*    | (18km)     | 130km      | 100km            | 2,000km          | 2,000km
+| Charon*    | (1km)      | Nil        | 5km              | 2,000km          | 2,000km
 |====
 
 
