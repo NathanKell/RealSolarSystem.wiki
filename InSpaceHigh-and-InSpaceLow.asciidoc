@@ -21,8 +21,8 @@ Charon is usually not displayed, but can be included by removing a z from the li
 | *Earth*    |  50km      | 140km      | 35,786km         | 35,786km
 | Moon       |  (7km)     | Nil        | 200km            | 150km
 | *Mars*     |  12km      | 125km      | 2,000km          | 3,000km
-| Phobos     |  (1km)     | Nil        | 5km              | 7km
-| Deimos     |  (1km)     | Nil        | 5km              | 5km
+| Phobos     |  (1km)     | Nil        | 5km              | 100km*
+| Deimos     |  (1km)     | Nil        | 5km              | 100km*
 | *Jupiter*  | 186km      | 1,400km    | 40,000km         | 70,000km
 | Io         | (18km)     | Nil        | 500km            | 2,000km
 | Europa     | (10km)     | Nil        | 500km            | 1,500km
@@ -43,4 +43,5 @@ Charon is usually not displayed, but can be included by removing a z from the li
 | Charon*    | (1km)      | Nil        | 5km              | 600km
 |====
 
+*Outside of SOI so very difficult or nearly impossible to get space high data
 
