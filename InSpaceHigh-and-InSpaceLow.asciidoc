@@ -13,7 +13,7 @@ what does it mean to be FlyingHigh on a body with no atmosphere? Who knows, but 
 This information can be found on: 
 GameData/RealSolarSystem/RSSKopernicus.cfg.
 
-More information about science values can be found on [RP0 wiki] (https://github.com/KSP-RO/RP-0/wiki/Science) 
+More information about science values can be found on [RP-1 wiki](https://github.com/KSP-RO/RP-1/wiki/Science).
 
 Charon is usually not displayed, but can be included by removing a z from the line with zbody=Charon 
 
